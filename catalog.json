@@ -1,0 +1,120 @@
+{
+  "catalogVersion": 3,
+  "instances": [
+    {
+      "id": "servidor-principal",
+      "name": "Servidor Principal",
+      "subtitle": "Supervivencia con mods",
+      "loader": {
+        "type": "forge",
+        "mcVersion": "1.20.1",
+        "loaderVersion": "47.4.28"
+      },
+      "javaVersion": 17,
+      "manifestUrl": "https://github.com/LexyKat/mi-mc-modpack/releases/download/pack-servidor-principal/manifest.json",
+      "serverAddress": "fragmentado.datho.st",
+      "theme": {
+        "scenePreset": "realm",
+        "accent": "#ff9a3d",
+        "accentSoft": "#ffc46b",
+        "playFrom": "#ffc46b",
+        "playTo": "#d85a20",
+        "playText": "#2a1203",
+        "logoTitle": "NEON REALM",
+        "logoSubtitle": "Supervivencia con mods",
+        "bgDay": "/scenes/realm-day.jpg",
+        "bgNight": "/scenes/realm-night.jpg",
+        "thumbnailDay": "/scenes/realm-card-day.jpg",
+        "thumbnailNight": "/scenes/realm-card-day.jpg",
+        "particles": "fireflies",
+        "floatingItemsDay": ["totem_of_undying", "diamond_sword", "netherite_pickaxe"],
+        "floatingItemsNight": ["nether_star", "lantern", "amethyst_shard"]
+      },
+      "defaultAnnouncements": [
+        {
+          "id": "sp-1",
+          "tag": "SERVIDOR",
+          "title": "Mundo listo para explorar",
+          "summary": "Entra con un clic: tus controles, sensibilidad y shaders personales siempre se respetan al actualizar.",
+          "imageUrl": "/scenes/realm-card-day.jpg",
+          "accent": "#ffc46b",
+          "featured": true
+        },
+        {
+          "id": "sp-2",
+          "tag": "COMUNIDAD",
+          "title": "Skins visibles para todos",
+          "summary": "Cambia tu skin 3D directamente a la derecha y copia el comando para que todo el servidor te vea.",
+          "imageUrl": "/scenes/realm-card-1.jpg",
+          "accent": "#6ff0f5"
+        },
+        {
+          "id": "sp-3",
+          "tag": "NOVEDAD",
+          "title": "Actualizaciones automáticas",
+          "summary": "Cuando el servidor publique nuevos mods o anuncios verás los cambios aquí sin reinstalar Neon Launch.",
+          "imageUrl": "/scenes/realm-card-2.jpg",
+          "accent": "#c69bff"
+        }
+      ]
+    },
+    {
+      "id": "juegos-del-hambre",
+      "name": "Juegos del Hambre",
+      "subtitle": "Torneo PvP · Arena",
+      "loader": {
+        "type": "forge",
+        "mcVersion": "1.20.1",
+        "loaderVersion": "47.4.28"
+      },
+      "javaVersion": 17,
+      "manifestUrl": "https://github.com/LexyKat/mi-mc-modpack/releases/download/v1.0.2/manifest.json",
+      "serverAddress": "",
+      "theme": {
+        "scenePreset": "winter-hg",
+        "accent": "#ff4655",
+        "accentSoft": "#ff9ea6",
+        "playFrom": "#ff626f",
+        "playTo": "#bf1a2e",
+        "playText": "#ffffff",
+        "logoTitle": "WINTER HUNGER GAMES",
+        "logoSubtitle": "Arena Oficial · Último en pie",
+        "logoImage": "/scenes/hg-logo.png",
+        "bgDay": "/scenes/hg-day.jpg",
+        "bgNight": "/scenes/hg-night.jpg",
+        "thumbnailDay": "/scenes/hg-card-fortress.jpg",
+        "thumbnailNight": "/scenes/hg-card-village.jpg",
+        "particles": "embers",
+        "floatingItemsDay": ["golden_apple", "spyglass", "diamond_sword"],
+        "floatingItemsNight": ["soul_lantern", "end_crystal", "firework_rocket"]
+      },
+      "defaultAnnouncements": [
+        {
+          "id": "hg-1",
+          "tag": "FORTALEZA",
+          "title": "Próxima ronda en la fortaleza helada",
+          "summary": "Reúne a tu equipo, revisa tu skin antes de saltar y prepárate para saquear los cofres cuando caiga la cuenta atrás.",
+          "imageUrl": "/scenes/hg-card-fortress.jpg",
+          "accent": "#6ff0f5",
+          "featured": true
+        },
+        {
+          "id": "hg-2",
+          "tag": "NAUFRAGIO",
+          "title": "Cofres y botín en el barco congelado",
+          "summary": "Los suministros especiales aparecen alrededor de la hoguera antes del cierre de zona.",
+          "imageUrl": "/scenes/hg-card-ship.jpg",
+          "accent": "#ffc46b"
+        },
+        {
+          "id": "hg-3",
+          "tag": "BOSQUE BOREAL",
+          "title": "Rutas altas entre los pinos",
+          "summary": "Usa los puentes colgantes del bosque para emboscar rivales o escapar de la tormenta.",
+          "imageUrl": "/scenes/hg-card-forest.jpg",
+          "accent": "#ff8f99"
+        }
+      ]
+    }
+  ]
+}

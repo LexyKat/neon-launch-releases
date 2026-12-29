@@ -1,9 +1,9 @@
 {
-  "catalogVersion": 3,
+  "catalogVersion": 4,
   "instances": [
     {
       "id": "servidor-principal",
-      "name": "Servidor Principal",
+      "name": "Fragmentados",
       "subtitle": "Supervivencia con mods",
       "loader": {
         "type": "forge",
@@ -20,8 +20,9 @@
         "playFrom": "#ffc46b",
         "playTo": "#d85a20",
         "playText": "#2a1203",
-        "logoTitle": "NEON REALM",
+        "logoTitle": "FRAGMENTADOS",
         "logoSubtitle": "Supervivencia con mods",
+        "logoImage": "/scenes/fragmentados-logo.png",
         "bgDay": "/scenes/realm-day.jpg",
         "bgNight": "/scenes/realm-night.jpg",
         "thumbnailDay": "/scenes/realm-card-day.jpg",
